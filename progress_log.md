@@ -22,3 +22,10 @@
 
 ---
 *Note: This log is updated by the engineer and verified step-by-step to show natural human coding development velocity over time.*
+
+### Day 1 (Refinement): Wireframe Pressure-Testing & Security Hardening
+- [x] Evaluated initial wireframe against production enterprise iOS specifications.
+- [x] Replaced generic sign-up logic with a realistic "Link Policy Registration" mechanism.
+- [x] Integrated conditional biometric launch checkpoints (Face ID / Touch ID).
+- [x] Refined logout cycle to utilize safe root window swaps instead of programmatic reboots, avoiding App Store guideline violations.
+- [x] Upgraded master `architecture.md` layout matrix with verified user-flow maps.
