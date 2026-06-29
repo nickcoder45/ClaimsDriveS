@@ -1,0 +1,17 @@
+# OS X Xcode files
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.xcworkspace/xcshareddata/xcschemes/*.xcscheme
+*.moved-aside
+
+# Architecture & Tools
+.bloop
+.bsp
+.metals
+.vimspector.json
+
+# Build directories
+build/
+DerivedData/
