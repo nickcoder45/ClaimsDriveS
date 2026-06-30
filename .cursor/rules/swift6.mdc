@@ -1,0 +1,12 @@
+---
+description: Applies whenever creating or modifying Swift source files.
+globs: ["*.swift"]
+alwaysApply: false
+---
+# Swift 6 Architecture Constraints
+
+## 🏛️ State & Memory Isolation
+- Ensure all SwiftUI view logic leverages modern @Observable macros.
+- View models must be decorated with @MainActor to secure UI rendering operations.
+- Inter-module communication must execute exclusively over Protocol abstractions defined inside CoreKit.
+- Programmatic UIKit constraints must use pure Anchor pinning structures without loading XIB/Storyboard roots.

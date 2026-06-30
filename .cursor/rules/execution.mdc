@@ -1,0 +1,14 @@
+---
+description: Applies when planning, building, or modifying any application feature or documentation step.
+globs: ["*"]
+alwaysApply: true
+---
+# Operational Execution Rules
+
+## 🚦 Focused Checklist Requirement
+- Before generating code, print a short, 3-bullet task breakdown mapping out the immediate modification.
+- Work on exactly ONE file. Once completed, stop writing code and ask the engineer to run a compilation pass or record a Git commit.
+
+## 🚫 Code Constraints
+- Never truncate code blocks.
+- Do not use placeholders or shorthand syntax markers.
