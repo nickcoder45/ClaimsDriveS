@@ -23,38 +23,38 @@ public final class AppCoordinator: Coordinator {
     }
     
     public func start() {
-        // Enforce basic fallback clean navigation setup configuration parameters
         navigationController.isNavigationBarHidden = true
         window.rootViewController = navigationController
         window.makeKeyAndVisible()
         
-        // Route straight to login for demonstration setup. In production, this checks KeyChain secure tokens.
-        showLoginGateway()
+        // Wrap our launch routing inside a Task block to safely cross the asynchronous actor boundary
+        Task {
+            await showLoginGateway()
+        }
     }
     
     /// Instantiates and routes the user into the programmatic UIKit login screen flow.
-    private func showLoginGateway() {
-        // Resolve our core abstraction contract requirements safely via our DI service locator container
-        let client = dependencyContainer.resolve(HTTPClient.self)
+    private func showLoginGateway() async {
+        // Correctly apply await to fetch dependencies safely from our isolated DependencyContainer actor
+        let client = await dependencyContainer.resolve(HTTPClient.self)
         
         let loginViewModel = LoginViewModel(httpClient: client)
         let loginVC = LoginViewController(viewModel: loginViewModel) { [weak self] in
-            // Execute a root routing transition path upon verified account validation
-            self?.showClaimsDashboard()
+            Task { @MainActor in
+                await self?.showClaimsDashboard()
+            }
         }
         
-        // Clear previous navigation memory frames to avoid multi-retained view pointer memory leaks
         navigationController.setViewControllers([loginVC], animated: true)
     }
     
     /// Wraps and instantiates the modern SwiftUI claims view dashboard seamlessly inside the root window wrapper.
-    private func showClaimsDashboard() {
-        let client = dependencyContainer.resolve(HTTPClient.self)
-        let storage = dependencyContainer.resolve(ClaimsLocalStorage.self)
+    private func showClaimsDashboard() async {
+        let client = await dependencyContainer.resolve(HTTPClient.self)
+        let storage = await dependencyContainer.resolve(ClaimsLocalStorage.self)
         
         let dashboardViewModel = ClaimsListViewModel(httpClient: client, localStorage: storage)
         
-        // Host our declarative SwiftUI layout natively inside a UIKit UIHostingController container shell
         let swiftUIView = ClaimsListView(
             viewModel: dashboardViewModel,
             onClaimSelected: { [weak self] selectedClaim in
@@ -89,13 +89,11 @@ public final class AppCoordinator: Coordinator {
         alert.addAction(UIAlertAction(title: "Cancel", style: .cancel))
         alert.addAction(UIAlertAction(title: "Terminate", style: .destructive) { [weak self] _ in
             Task { @MainActor in
-                let storage = self?.dependencyContainer.resolve(ClaimsLocalStorage.self)
+                guard let self = self else { return }
+                let storage = await self.dependencyContainer.resolve(ClaimsLocalStorage.self)
                 
-                // Clear local hardware runtime databases to preserve off-grid device privacy metrics
-                try? await storage?.clearLocalCache()
-                
-                // Swap the root view tree instantly back to the gateway login interface frame
-                self?.showLoginGateway()
+                try? await storage.clearLocalCache()
+                await self.showLoginGateway()
             }
         })
         
