@@ -40,9 +40,10 @@ public final class CoreDataStack: @unchecked Sendable {
             }
         }
         
-        // Ensure changes from background processing tasks sync automatically to our UI views
+        // FIX: Instantiate a localized policy type to completely satisfy strict Swift 6 Concurrency isolation bounds
+        let safeMergePolicy = NSMergePolicy(mergeType: .mergeByPropertyObjectTrumpMergeType)
         persistentContainer.viewContext.automaticallyMergesChangesFromParent = true
-        persistentContainer.viewContext.mergePolicy = NSMergeByPropertyObjectTrumpMergePolicy
+        persistentContainer.viewContext.mergePolicy = safeMergePolicy
     }
     
     /// Generates a temporary background execution context for intensive decoding or background parsing.
@@ -50,7 +51,11 @@ public final class CoreDataStack: @unchecked Sendable {
     public func newBackgroundContext() -> NSManagedObjectContext {
         let context = persistentContainer.newBackgroundContext()
         context.automaticallyMergesChangesFromParent = true
-        context.mergePolicy = NSMergeByPropertyObjectTrumpMergePolicy
+        
+        // FIX: Supply the isolated local policy setup to background workers safely
+        let backgroundSafeMergePolicy = NSMergePolicy(mergeType: .mergeByPropertyObjectTrumpMergeType)
+        context.mergePolicy = backgroundSafeMergePolicy
+        
         return context
     }
     
