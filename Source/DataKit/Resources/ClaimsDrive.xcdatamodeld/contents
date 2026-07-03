@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" systemVersion="11G63" minimumToolsVersion="Automatic" macromodules="Automatic" runtimeArchitecture="Universal" URL="http://apple.com">
+    
+        <attribute name="claimId" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="policyNumber" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="type" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="status" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="incidentDate" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="adjustorName" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="adjustorEmail" attributeType="String" optional="NO" syncable="YES"/>
+        <attribute name="estimatedPayout" attributeType="Double" optional="NO" defaultValueString="0.0" syncable="YES"/>
+        <attribute name="claimDescription" attributeType="String" optional="YES" syncable="YES"/>
+    
+</model>

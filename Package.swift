@@ -22,7 +22,10 @@ let package = Package(
         .target(
             name: "DataKit",
             dependencies: ["CoreKit"],
-            path: "Source/DataKit"
+            path: "Source/DataKit",
+            resources: [
+                .process("Resources/ClaimsDrive.xcdatamodeld")
+            ]
         ),
         .target(
             name: "AuthFeature",
@@ -33,6 +36,11 @@ let package = Package(
             name: "ClaimsFeature",
             dependencies: ["CoreKit", "DataKit"],
             path: "Source/ClaimsFeature"
+        ),
+        .executableTarget(
+            name: "ClaimsDriveApp",
+            dependencies: ["CoreKit", "DataKit", "AuthFeature", "ClaimsFeature"],
+            path: "App"
         )
     ]
 )
