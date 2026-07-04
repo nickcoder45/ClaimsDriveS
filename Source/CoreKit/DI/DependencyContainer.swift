@@ -11,7 +11,7 @@ public actor DependencyContainer {
     private init() {}
     
     // Type-safe storage mapping a structural string key to a dependency factory closure.
-    private var factories: [String: () -> Any] = [:]
+    private var factories: [String: @Sendable () -> Any] = [:]
     
     // Type-safe storage caching instantiated singleton instances.
     private var cache: [String: Any] = [:]
@@ -20,9 +20,9 @@ public actor DependencyContainer {
     /// - Parameters:
     ///   - type: The protocol or type interface to register.
     ///   - factory: The closure executing initialization when requested.
-    public func register<T>(_ type: T.Type, factory: @escaping () -> T) {
+    public func register<T>(_ type: T.Type, factory: @escaping @Sendable () -> T) {
         let key = String(reflecting: type)
-        factories[key] = factory
+        factories[key] = { factory() }
     }
     
     /// Resolves and returns a registered dependency.

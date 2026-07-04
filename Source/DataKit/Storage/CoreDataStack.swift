@@ -40,8 +40,8 @@ public final class CoreDataStack: @unchecked Sendable {
             }
         }
         
-        // FIX: Instantiate a localized policy type to completely satisfy strict Swift 6 Concurrency isolation bounds
-        let safeMergePolicy = NSMergePolicy(mergeType: .mergeByPropertyObjectTrumpMergeType)
+        // Instantiate a localized policy to satisfy strict Swift 6 concurrency isolation.
+        let safeMergePolicy = NSMergePolicy(merge: .mergeByPropertyObjectTrumpMergePolicyType)
         persistentContainer.viewContext.automaticallyMergesChangesFromParent = true
         persistentContainer.viewContext.mergePolicy = safeMergePolicy
     }
@@ -52,8 +52,8 @@ public final class CoreDataStack: @unchecked Sendable {
         let context = persistentContainer.newBackgroundContext()
         context.automaticallyMergesChangesFromParent = true
         
-        // FIX: Supply the isolated local policy setup to background workers safely
-        let backgroundSafeMergePolicy = NSMergePolicy(mergeType: .mergeByPropertyObjectTrumpMergeType)
+        // Supply the isolated local policy setup to background workers safely.
+        let backgroundSafeMergePolicy = NSMergePolicy(merge: .mergeByPropertyObjectTrumpMergePolicyType)
         context.mergePolicy = backgroundSafeMergePolicy
         
         return context

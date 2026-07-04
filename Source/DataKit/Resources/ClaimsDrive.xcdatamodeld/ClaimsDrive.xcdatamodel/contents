@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22758" systemVersion="23F79" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="CDClaim" representedClassName="CDClaim" syncable="YES">
+        <attribute name="adjustorEmail" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="adjustorName" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="claimDescription" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="claimId" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="estimatedPayout" optional="NO" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES" syncable="YES"/>
+        <attribute name="incidentDate" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="policyNumber" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="status" optional="NO" attributeType="String" syncable="YES"/>
+        <attribute name="type" optional="NO" attributeType="String" syncable="YES"/>
+    </entity>
+</model>
