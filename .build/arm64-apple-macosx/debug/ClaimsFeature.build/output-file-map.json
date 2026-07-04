@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/primary.swiftdeps"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimDetailViewController.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimsListView.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/ViewModel/ClaimsListViewModel.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.dia"
+  }
+}

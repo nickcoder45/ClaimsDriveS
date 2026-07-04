@@ -1,0 +1,941 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AuthFeature-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/sources",
+      "importPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/Model/LoginValidation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/View/LoginViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/ViewModel/LoginViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/CoreKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AuthFeature",
+      "moduleOutputPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/AuthFeature.swiftmodule",
+      "objects" : [
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/include/AuthFeature-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+        "-target",
+        "arm64-apple-ios15.0-simulator",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "claimsdrive"
+      ],
+      "outputFileMapPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/AuthFeature.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/Model/LoginValidation.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/View/LoginViewController.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/ViewModel/LoginViewModel.swift"
+      ],
+      "tempsPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.ClaimsFeature-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/sources",
+      "importPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimDetailViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimsListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/ViewModel/ClaimsListViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/CoreKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/DataKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "ClaimsFeature",
+      "moduleOutputPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/ClaimsFeature.swiftmodule",
+      "objects" : [
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/include/ClaimsFeature-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+        "-target",
+        "arm64-apple-ios15.0-simulator",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "claimsdrive"
+      ],
+      "outputFileMapPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimDetailViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/ClaimsListViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/ClaimsFeature.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimDetailViewController.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimsListView.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/ViewModel/ClaimsListViewModel.swift"
+      ],
+      "tempsPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CoreKit-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/sources",
+      "importPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/DI/DependencyContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/HTTPClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/NetworkError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Protocols/Coordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CoreKit",
+      "moduleOutputPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/CoreKit.swiftmodule",
+      "objects" : [
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/include/CoreKit-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+        "-target",
+        "arm64-apple-ios15.0-simulator",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "claimsdrive"
+      ],
+      "outputFileMapPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/CoreKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/DI/DependencyContainer.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/HTTPClient.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/NetworkError.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Protocols/Coordinator.swift"
+      ],
+      "tempsPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.DataKit-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/sources",
+      "importPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/CoreKit.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "DataKit",
+      "moduleOutputPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/DataKit.swiftmodule",
+      "objects" : [
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.swift.o",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/include/DataKit-Swift.h",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+        "-target",
+        "arm64-apple-ios15.0-simulator",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "claimsdrive"
+      ],
+      "outputFileMapPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules/DataKit.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift",
+        "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift"
+      ],
+      "tempsPath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AuthFeature" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AuthFeature",
+      "-package-name",
+      "claimsdrive",
+      "-c",
+      "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/Model/LoginValidation.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/View/LoginViewController.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/ViewModel/LoginViewModel.swift",
+      "-I",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/include/AuthFeature-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+      "-target",
+      "arm64-apple-ios15.0-simulator",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "claimsdrive",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "ClaimsFeature" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "ClaimsFeature",
+      "-package-name",
+      "claimsdrive",
+      "-c",
+      "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimDetailViewController.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimsListView.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/ViewModel/ClaimsListViewModel.swift",
+      "-I",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/include/ClaimsFeature-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+      "-target",
+      "arm64-apple-ios15.0-simulator",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "claimsdrive",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "CoreKit" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "CoreKit",
+      "-package-name",
+      "claimsdrive",
+      "-c",
+      "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/DI/DependencyContainer.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/HTTPClient.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/NetworkError.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Protocols/Coordinator.swift",
+      "-I",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/include/CoreKit-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+      "-target",
+      "arm64-apple-ios15.0-simulator",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "claimsdrive",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "DataKit" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "DataKit",
+      "-package-name",
+      "claimsdrive",
+      "-c",
+      "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift",
+      "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift",
+      "-I",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/include/DataKit-Swift.h",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk",
+      "-target",
+      "arm64-apple-ios15.0-simulator",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "claimsdrive",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AuthFeature" : [
+      "CoreKit"
+    ],
+    "ClaimsFeature" : [
+      "DataKit",
+      "CoreKit"
+    ],
+    "CoreKit" : [
+
+    ],
+    "DataKit" : [
+      "CoreKit"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/Model/LoginValidation.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/View/LoginViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/ViewModel/LoginViewModel.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/sources"
+    },
+    "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimDetailViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/View/ClaimsListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/ClaimsFeature/ViewModel/ClaimsListViewModel.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/ClaimsFeature.build/sources"
+    },
+    "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/DI/DependencyContainer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/HTTPClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/NetworkError.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Protocols/Coordinator.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/sources"
+    },
+    "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/sources"
+    },
+    "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

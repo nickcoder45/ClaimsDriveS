@@ -1,0 +1,40 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/primary.swiftdeps"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimDTO.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/UserDTO.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/URLSessionHTTPClient.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/ClaimsLocalStorage.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/DataKit.build/CoreDataStack.dia"
+  }
+}

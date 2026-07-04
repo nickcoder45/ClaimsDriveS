@@ -25,12 +25,18 @@ public final class URLSessionHTTPClient: HTTPClient, @unchecked Sendable {
         do {
             (data, response) = try await session.data(for: request)
         } catch {
-            // Intercept local hardware or connection drops
             let nsError = error as NSError
-            if nsError.domain == NSURLErrorDomain && nsError.code == NSURLErrorNotConnectedToInternet {
-                throw NetworkError.noInternet
+            if nsError.domain == NSURLErrorDomain {
+                switch nsError.code {
+                case NSURLErrorNotConnectedToInternet:
+                    throw NetworkError.noInternet
+                case NSURLErrorCannotFindHost, NSURLErrorCannotConnectToHost, NSURLErrorDNSLookupFailed:
+                    throw NetworkError.connectionFailed(error.localizedDescription)
+                default:
+                    throw NetworkError.connectionFailed(error.localizedDescription)
+                }
             }
-            throw NetworkError.decodingError(error.localizedDescription)
+            throw NetworkError.connectionFailed(error.localizedDescription)
         }
         
         // Validate the HTTP response header code

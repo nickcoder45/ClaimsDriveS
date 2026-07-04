@@ -1,0 +1,5 @@
+/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/ClaimDTO.swift
+/Users/nicholasriley/ClaimsDrive/Source/DataKit/Models/UserDTO.swift
+/Users/nicholasriley/ClaimsDrive/Source/DataKit/Network/URLSessionHTTPClient.swift
+/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/ClaimsLocalStorage.swift
+/Users/nicholasriley/ClaimsDrive/Source/DataKit/Storage/CoreDataStack.swift

@@ -36,11 +36,6 @@ let package = Package(
             name: "ClaimsFeature",
             dependencies: ["CoreKit", "DataKit"],
             path: "Source/ClaimsFeature"
-        ),
-        .executableTarget(
-            name: "ClaimsDriveApp",
-            dependencies: ["CoreKit", "DataKit", "AuthFeature", "ClaimsFeature"],
-            path: "App"
         )
     ]
 )

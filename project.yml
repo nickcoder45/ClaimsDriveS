@@ -1,0 +1,49 @@
+name: ClaimsDrive
+options:
+  bundleIdPrefix: com.claimsdrive
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+packages:
+  ClaimsDriveModules:
+    path: .
+targets:
+  ClaimsDrive:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+        excludes:
+          - Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.claimsdrive.app
+        PRODUCT_NAME: ClaimsDrive
+        INFOPLIST_FILE: App/Info.plist
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0
+    dependencies:
+      - package: ClaimsDriveModules
+        product: CoreKit
+      - package: ClaimsDriveModules
+        product: DataKit
+      - package: ClaimsDriveModules
+        product: AuthFeature
+      - package: ClaimsDriveModules
+        product: ClaimsFeature
+schemes:
+  ClaimsDrive:
+    build:
+      targets:
+        ClaimsDrive: all
+    run:
+      config: Debug
+    management:
+      shared: true
+      isShown: true
+      orderHint: 0

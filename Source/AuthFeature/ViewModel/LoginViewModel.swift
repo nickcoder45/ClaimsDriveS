@@ -59,8 +59,7 @@ public final class LoginViewModel {
         
         // 4. Dispatch the async request over our isolated network layer
         do {
-            // Note: In an integrated app, this maps data payloads to our shared UserDTO format
-            let _: [String: String] = try await httpClient.execute(request: request)
+            let _: LoginResponse = try await httpClient.execute(request: request)
             
             // Success transition path
             isAuthenticated = true
@@ -78,4 +77,12 @@ public final class LoginViewModel {
         // 5. Tear down background indicator states smoothly on completion
         isLoading = false
     }
+}
+
+/// Decodes the authentication payload returned by the network layer.
+private struct LoginResponse: Decodable, Sendable {
+    let id: String
+    let email: String
+    let fullName: String
+    let accessToken: String?
 }

@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/primary.swiftdeps"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/Model/LoginValidation.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginValidation.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/View/LoginViewController.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewController.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/AuthFeature/ViewModel/LoginViewModel.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/AuthFeature.build/LoginViewModel.dia"
+  }
+}

@@ -1,43 +1,37 @@
 import Foundation
+import Combine
 import CoreKit
 import DataKit
 
 /// A modern, state-driven Presentation ViewModel governing the claims dashboard.
 /// Leverages modern Swift Concurrency and acts as the data source for our SwiftUI list layer.
 @MainActor
-public final class ClaimsListViewModel {
+public final class ClaimsListViewModel: ObservableObject {
     
-    // Dependencies injected via abstract structural contracts
     private let httpClient: HTTPClient
     private let localStorage: ClaimsLocalStorage
     
-    // Observed UI States
-    public private(set) var claims: [ClaimDTO] = []
-    public private(set) var isLoading: Bool = false
-    public private(set) var errorMessage: String? = nil
+    @Published public private(set) var claims: [ClaimDTO] = []
+    @Published public private(set) var isLoading: Bool = false
+    @Published public private(set) var errorMessage: String? = nil
     
-    /// Initializes the Claims List View Model with required repository contracts.
     public init(httpClient: HTTPClient, localStorage: ClaimsLocalStorage) {
         self.httpClient = httpClient
         self.localStorage = localStorage
     }
     
-    /// Coordinates loading operations by prioritizing local cached data before executing live API refreshes.
     public func loadClaims() async {
         errorMessage = nil
         
-        // 1. Instantly pull items from our local Core Data disk database to keep the UI immediate
         do {
             self.claims = try await localStorage.fetchLocalClaims()
         } catch {
             self.errorMessage = "Failed to load cached insurance file history."
         }
         
-        // 2. Automatically dispatch a background refresh network data sync pass
         await refreshClaimsFromServer()
     }
     
-    /// Forces a clean synchronization loop pulling fresh data targets from the remote cloud network.
     public func refreshClaimsFromServer() async {
         guard !isLoading else { return }
         
@@ -55,28 +49,81 @@ public final class ClaimsListViewModel {
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         
         do {
-            // Fetch raw decoded array records via our abstract network target client
             let remoteClaims: [ClaimDTO] = try await httpClient.execute(request: request)
-            
-            // Persist the clean network state directly down into our Core Data storage disk cache
             try await localStorage.saveRemoteClaims(remoteClaims)
-            
-            // Read fresh unified state assets back into memory to redraw our views smoothly
             self.claims = try await localStorage.fetchLocalClaims()
         } catch {
-            // Intercept errors safely without crashing the main application thread execution tree
             if let networkError = error as? NetworkError {
                 self.errorMessage = networkError.localizedDescription
             } else {
                 self.errorMessage = error.localizedDescription
             }
             
-            // Fall back gracefully: if network fails, we retain our previously loaded offline items!
             if self.claims.isEmpty {
                 self.errorMessage = "Offline mode active. No cached claim information discovered on device."
             }
         }
         
         isLoading = false
+    }
+    
+    public func addClaim(
+        type: String,
+        policyNumber: String,
+        status: String,
+        incidentDate: String,
+        adjustorName: String,
+        adjustorEmail: String,
+        estimatedPayout: Double,
+        description: String
+    ) async -> Bool {
+        let trimmedType = type.trimmingCharacters(in: .whitespacesAndNewlines)
+        let trimmedPolicy = policyNumber.trimmingCharacters(in: .whitespacesAndNewlines)
+        
+        guard !trimmedType.isEmpty else {
+            errorMessage = "Claim type is required."
+            return false
+        }
+        
+        guard !trimmedPolicy.isEmpty else {
+            errorMessage = "Policy number is required."
+            return false
+        }
+        
+        let claim = ClaimDTO(
+            claimId: "CLM-\(UUID().uuidString.prefix(8).uppercased())",
+            policyNumber: trimmedPolicy,
+            type: trimmedType,
+            status: status,
+            incidentDate: incidentDate,
+            adjustorName: adjustorName.trimmingCharacters(in: .whitespacesAndNewlines),
+            adjustorEmail: adjustorEmail.trimmingCharacters(in: .whitespacesAndNewlines),
+            estimatedPayout: estimatedPayout,
+            description: description.trimmingCharacters(in: .whitespacesAndNewlines)
+        )
+        
+        do {
+            try await localStorage.addClaim(claim)
+            self.claims = try await localStorage.fetchLocalClaims()
+            errorMessage = nil
+            return true
+        } catch {
+            errorMessage = "Failed to save the new claim."
+            return false
+        }
+    }
+    
+    public func deleteClaims(at offsets: IndexSet) async {
+        let claimsToDelete = offsets.map { claims[$0] }
+        
+        do {
+            for claim in claimsToDelete {
+                try await localStorage.deleteClaim(claimId: claim.claimId)
+            }
+            self.claims = try await localStorage.fetchLocalClaims()
+            errorMessage = nil
+        } catch {
+            errorMessage = "Failed to delete the selected claim."
+        }
     }
 }

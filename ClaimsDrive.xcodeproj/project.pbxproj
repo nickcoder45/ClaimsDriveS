@@ -1,0 +1,363 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		201BD5ABDF960CB4BC0CDBA8 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7E2198550C6AE1050E8366C /* AppCoordinator.swift */; };
+		3B38F3E8335A349218D6796A /* DataKit in Frameworks */ = {isa = PBXBuildFile; productRef = BFC20E0EE0410ABB3A6AD593 /* DataKit */; };
+		42A9CCABC0B818804C81905C /* AuthFeature in Frameworks */ = {isa = PBXBuildFile; productRef = FB9BCBB1492DF54AF22E14AD /* AuthFeature */; };
+		6C2132E2D5310F22BF1483F4 /* ClaimsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 7DE97BF1F256C1526F204CFC /* ClaimsFeature */; };
+		6D00E4BAD68303D10B37FCC1 /* ClaimsDriveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266407480F1CE955503E518C /* ClaimsDriveApp.swift */; };
+		CFFA3A2F0157A16E4AA24F58 /* CoreKit in Frameworks */ = {isa = PBXBuildFile; productRef = 752C85928B8084AC2CCDEAA9 /* CoreKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		266407480F1CE955503E518C /* ClaimsDriveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaimsDriveApp.swift; sourceTree = "<group>"; };
+		3FE4A228E59B6A5EB3A8A331 /* ClaimsDrive.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ClaimsDrive.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB817BF89908755804D2AD23 /* ClaimsDrive */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ClaimsDrive; path = .; sourceTree = SOURCE_ROOT; };
+		E7E2198550C6AE1050E8366C /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E4A1F111C918ABE50ED488C1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFFA3A2F0157A16E4AA24F58 /* CoreKit in Frameworks */,
+				3B38F3E8335A349218D6796A /* DataKit in Frameworks */,
+				42A9CCABC0B818804C81905C /* AuthFeature in Frameworks */,
+				6C2132E2D5310F22BF1483F4 /* ClaimsFeature in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18EC0942D7BBADB11ED681A5 = {
+			isa = PBXGroup;
+			children = (
+				1BD7D778FCE72B4FB05B0990 /* App */,
+				9C35E8E0A95593D723177032 /* Packages */,
+				83C43AC479268581AA54A760 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1BD7D778FCE72B4FB05B0990 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E7E2198550C6AE1050E8366C /* AppCoordinator.swift */,
+				266407480F1CE955503E518C /* ClaimsDriveApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		83C43AC479268581AA54A760 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3FE4A228E59B6A5EB3A8A331 /* ClaimsDrive.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C35E8E0A95593D723177032 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DB817BF89908755804D2AD23 /* ClaimsDrive */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F8C7704C03A6DA122166F8BD /* ClaimsDrive */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BB399350F02887279D11A0E /* Build configuration list for PBXNativeTarget "ClaimsDrive" */;
+			buildPhases = (
+				D6A0014C321D72B81BBACE83 /* Sources */,
+				E4A1F111C918ABE50ED488C1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClaimsDrive;
+			packageProductDependencies = (
+				752C85928B8084AC2CCDEAA9 /* CoreKit */,
+				BFC20E0EE0410ABB3A6AD593 /* DataKit */,
+				FB9BCBB1492DF54AF22E14AD /* AuthFeature */,
+				7DE97BF1F256C1526F204CFC /* ClaimsFeature */,
+			);
+			productName = ClaimsDrive;
+			productReference = 3FE4A228E59B6A5EB3A8A331 /* ClaimsDrive.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		85B902B7BDDFAA8FF1ABC0E5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F8C7704C03A6DA122166F8BD = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 496B63BD718C77B7717A8481 /* Build configuration list for PBXProject "ClaimsDrive" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 18EC0942D7BBADB11ED681A5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6250A03A9146A3059DBD6074 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 83C43AC479268581AA54A760 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F8C7704C03A6DA122166F8BD /* ClaimsDrive */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D6A0014C321D72B81BBACE83 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				201BD5ABDF960CB4BC0CDBA8 /* AppCoordinator.swift in Sources */,
+				6D00E4BAD68303D10B37FCC1 /* ClaimsDriveApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		82811777DF71BB2FF56E10C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.claimsdrive.app;
+				PRODUCT_NAME = ClaimsDrive;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8CC3F60573E1A6FA065B73B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9B3DC4B5CCC91FBF8F9BE93B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.claimsdrive.app;
+				PRODUCT_NAME = ClaimsDrive;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C30BDBE990C4F66A1A04D169 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BB399350F02887279D11A0E /* Build configuration list for PBXNativeTarget "ClaimsDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82811777DF71BB2FF56E10C2 /* Debug */,
+				9B3DC4B5CCC91FBF8F9BE93B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		496B63BD718C77B7717A8481 /* Build configuration list for PBXProject "ClaimsDrive" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CC3F60573E1A6FA065B73B0 /* Debug */,
+				C30BDBE990C4F66A1A04D169 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6250A03A9146A3059DBD6074 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		752C85928B8084AC2CCDEAA9 /* CoreKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreKit;
+		};
+		7DE97BF1F256C1526F204CFC /* ClaimsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ClaimsFeature;
+		};
+		BFC20E0EE0410ABB3A6AD593 /* DataKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DataKit;
+		};
+		FB9BCBB1492DF54AF22E14AD /* AuthFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AuthFeature;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 85B902B7BDDFAA8FF1ABC0E5 /* Project object */;
+}

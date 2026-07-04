@@ -9,6 +9,7 @@ public enum NetworkError: Error, LocalizedError, Equatable {
     case apiError(statusCode: Int)
     case unauthorized
     case noInternet
+    case connectionFailed(String)
     
     public var errorDescription: String? {
         switch self {
@@ -24,6 +25,8 @@ public enum NetworkError: Error, LocalizedError, Equatable {
             return "Session expired or unauthorized credentials."
         case .noInternet:
             return "No active internet connection discovered."
+        case .connectionFailed(let message):
+            return "Unable to reach server: \(message)"
         }
     }
 }

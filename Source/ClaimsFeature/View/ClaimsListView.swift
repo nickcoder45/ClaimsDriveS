@@ -5,12 +5,12 @@ import DataKit
 /// Leverages native pull-to-refresh structures and performance list layouts.
 public struct ClaimsListView: View {
     
-    // Observed state machine engine handle
-    private let viewModel: ClaimsListViewModel
+    @ObservedObject private var viewModel: ClaimsListViewModel
     private var onLogoutTriggered: () -> Void
     private var onClaimSelected: (ClaimDTO) -> Void
     
-    /// Initializes the view with required coordination actions and business layers.
+    @State private var isPresentingAddClaim = false
+    
     public init(
         viewModel: ClaimsListViewModel,
         onClaimSelected: @escaping (ClaimDTO) -> Void,
@@ -28,7 +28,6 @@ public struct ClaimsListView: View {
                     .ignoresSafeArea()
                 
                 VStack {
-                    // Display error toast warning if localized sync drops
                     if let errorMessage = viewModel.errorMessage {
                         Text(errorMessage)
                             .font(.caption)
@@ -52,7 +51,7 @@ public struct ClaimsListView: View {
                                 .foregroundColor(.secondary)
                             Text("No Claims File Found")
                                 .font(.headline)
-                            Text("Pull down to request an administrative search.")
+                            Text("Tap + to file a new claim, or pull down to sync.")
                                 .font(.subheadline)
                                 .foregroundColor(.secondary)
                                 .multilineTextAlignment(.center)
@@ -60,29 +59,45 @@ public struct ClaimsListView: View {
                         .padding(40)
                         Spacer()
                     } else {
-                        List(viewModel.claims, id: \.claimId) { claim in
-                            Button(action: { onClaimSelected(claim) }) {
-                                ClaimRowView(claim: claim)
+                        List {
+                            ForEach(viewModel.claims, id: \.claimId) { claim in
+                                Button(action: { onClaimSelected(claim) }) {
+                                    ClaimRowView(claim: claim)
+                                }
+                                .buttonStyle(PlainButtonStyle())
                             }
-                            .buttonStyle(PlainButtonStyle())
+                            .onDelete { offsets in
+                                Task { await viewModel.deleteClaims(at: offsets) }
+                            }
                         }
                         .listStyle(InsetGroupedListStyle())
                         .refreshable {
-                            // Native pull-to-refresh execution routine hook
                             await viewModel.refreshClaimsFromServer()
                         }
                     }
                 }
             }
             .navigationTitle("Claims Tracker")
-            .navigationBarItems(trailing: Button(action: onLogoutTriggered) {
-                Text("Logout")
-                    .fontWeight(.semibold)
-                    .foregroundColor(.red)
-            })
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button(action: { isPresentingAddClaim = true }) {
+                        Image(systemName: "plus")
+                    }
+                    .accessibilityLabel("Add Claim")
+                }
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button(action: onLogoutTriggered) {
+                        Text("Logout")
+                            .fontWeight(.semibold)
+                            .foregroundColor(.red)
+                    }
+                }
+            }
+            .sheet(isPresented: $isPresentingAddClaim) {
+                AddClaimView(viewModel: viewModel)
+            }
         }
         .task {
-            // Trigger synchronization sequence when view becomes active
             await viewModel.loadClaims()
         }
     }
@@ -127,7 +142,7 @@ struct ClaimRowView: View {
     
     private func statusColor(_ status: String) -> Color {
         switch status.lowercased() {
-        case "approved", "resolved": return .green
+        case "approved", "resolved", "closed": return .green
         case "in review", "pending": return .orange
         default: return .red
         }

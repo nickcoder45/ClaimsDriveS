@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/primary.swiftdeps"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/DI/DependencyContainer.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/DependencyContainer.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/HTTPClient.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/HTTPClient.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Network/NetworkError.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/NetworkError.dia"
+  },
+  "/Users/nicholasriley/ClaimsDrive/Source/CoreKit/Protocols/Coordinator.swift": {
+    "dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.d",
+    "object": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.swift.o",
+    "swiftmodule": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator~partial.swiftmodule",
+    "swift-dependencies": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.swiftdeps",
+    "diagnostics": "/Users/nicholasriley/ClaimsDrive/.build/arm64-apple-macosx/debug/CoreKit.build/Coordinator.dia"
+  }
+}

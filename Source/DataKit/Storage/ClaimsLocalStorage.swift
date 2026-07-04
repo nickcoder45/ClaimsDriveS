@@ -11,6 +11,12 @@ public protocol ClaimsLocalStorage: Sendable {
     /// Persists an array of server-side data transfer objects directly into Core Data.
     func saveRemoteClaims(_ claims: [ClaimDTO]) async throws
     
+    /// Inserts a single user-created claim into the local Core Data cache.
+    func addClaim(_ claim: ClaimDTO) async throws
+    
+    /// Removes a claim from the local Core Data cache by its unique identifier.
+    func deleteClaim(claimId: String) async throws
+    
     /// Wipes the local database cache entirely during a secure logout sequence.
     func clearLocalCache() async throws
 }
@@ -77,6 +83,45 @@ public final class CoreDataClaimsStorage: ClaimsLocalStorage, @unchecked Sendabl
                 claimObject.setValue(claim.adjustorEmail, forKey: "adjustorEmail")
                 claimObject.setValue(claim.estimatedPayout, forKey: "estimatedPayout")
                 claimObject.setValue(claim.description, forKey: "claimDescription")
+            }
+            
+            try self.coreDataStack.saveContext(backgroundContext)
+        }
+    }
+    
+    public func addClaim(_ claim: ClaimDTO) async throws {
+        let backgroundContext = coreDataStack.newBackgroundContext()
+        
+        try await backgroundContext.perform {
+            guard let entity = NSEntityDescription.entity(forEntityName: "CDClaim", in: backgroundContext) else {
+                throw NSError(domain: "DataKit.Storage", code: 500, userInfo: [NSLocalizedDescriptionKey: "Failed to locate entity entry definition."])
+            }
+            
+            let claimObject = NSManagedObject(entity: entity, insertInto: backgroundContext)
+            claimObject.setValue(claim.claimId, forKey: "claimId")
+            claimObject.setValue(claim.policyNumber, forKey: "policyNumber")
+            claimObject.setValue(claim.type, forKey: "type")
+            claimObject.setValue(claim.status, forKey: "status")
+            claimObject.setValue(claim.incidentDate, forKey: "incidentDate")
+            claimObject.setValue(claim.adjustorName, forKey: "adjustorName")
+            claimObject.setValue(claim.adjustorEmail, forKey: "adjustorEmail")
+            claimObject.setValue(claim.estimatedPayout, forKey: "estimatedPayout")
+            claimObject.setValue(claim.description, forKey: "claimDescription")
+            
+            try self.coreDataStack.saveContext(backgroundContext)
+        }
+    }
+    
+    public func deleteClaim(claimId: String) async throws {
+        let backgroundContext = coreDataStack.newBackgroundContext()
+        
+        try await backgroundContext.perform {
+            let fetchRequest = NSFetchRequest<NSManagedObject>(entityName: "CDClaim")
+            fetchRequest.predicate = NSPredicate(format: "claimId == %@", claimId)
+            
+            let matchingObjects = try backgroundContext.fetch(fetchRequest)
+            for object in matchingObjects {
+                backgroundContext.delete(object)
             }
             
             try self.coreDataStack.saveContext(backgroundContext)
